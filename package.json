@@ -1,0 +1,22 @@
+{
+  "name": "electron-sandboxed-preview-security-demo",
+  "version": "1.0.0",
+  "description": "Minimal Electron demo of 3-layer defense-in-depth for external link handling in sandboxed HTML previews (inspired by deepseek-harness Discussion #14304)",
+  "license": "MIT",
+  "private": true,
+  "main": "dist/main/main.js",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --coverage",
+    "start": "electron dist/main/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@vitest/coverage-v8": "^2.1.8",
+    "electron": "^33.2.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
